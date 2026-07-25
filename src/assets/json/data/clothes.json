@@ -1,0 +1,20 @@
+{
+    "clothes": [
+        {
+            "id": "1",
+            "name": "Mast & harbour",
+            "description": "Men Slim Fit Casual Shirt",
+            "size": "39",
+            "price": 680,
+            "images": "/assets/image/home-image/medal-photo/shirt.jpg"
+        },
+        {
+            "id": "2",
+            "name": "Mast & harbour",
+            "description": "Men Slim Fit Casual Shirt",
+            "size": "38",
+            "price": 680,
+            "images": "/assets/image/home-image/medal-photo/denim-jackets.avif"
+        }
+    ]
+}

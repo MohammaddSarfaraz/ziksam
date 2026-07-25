@@ -1,0 +1,112 @@
+.main {
+    width: 320px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 10px;
+
+    .header {
+        text-align: center;
+
+        h5 {
+            font-size: 30px;
+            font-weight: 600;
+            font-family: Georgia, serif;
+            line-height: 1;
+            color: #09203b;
+            // -webkit-box-reflect: below 1px linear-gradient(transparent,#0005);
+        }
+    }
+
+    .login-email {
+        input {
+            outline: none;
+            border: 1px solid #e7e7e7;
+            padding: 7px;
+            border-radius: 7px;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        input::placeholder {
+            color: #9c9c9c;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+        }
+
+        label {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+    }
+
+    .checkbox {
+        display: flex;
+
+        input {
+            margin-top: 1px;
+            cursor: pointer;
+        }
+
+        label {
+            font-weight: 600;
+            margin-left: 10px;
+            font-size: 14px;
+        }
+
+        span {
+            margin-left: auto !important;
+            color: #3389eb;
+            font-weight: 500;
+            font-size: 14px;
+            transition: .3s;
+            cursor: pointer;
+        }
+
+        span:hover {
+            color: #144e91;
+            transition: .3s;
+        }
+    }
+
+    .bttn {
+        button {
+            width: 100%;
+            margin-top: 15px;
+            border: none;
+            padding: 7px;
+            background: #256dc0;
+            color: #fff;
+            border-radius: 7px;
+            font-size: 14px;
+            transition: .3s;
+        }
+
+        button:hover {
+            background: #164f91;
+            transition: .3s;
+        }
+    }
+
+    .foot {
+        text-align: center;
+        margin-top: 15px;
+        font-weight: 500;
+        font-size: 14px;
+
+        p {
+            color: #353535;
+        }
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .main {
+        max-width: 90%;
+        /* Adjust maximum width for smaller screens */
+    }
+}

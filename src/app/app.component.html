@@ -1,0 +1,7 @@
+<section style="overflow-x: hidden;">
+    <div>
+        <app-header *ngIf="isShowHeader"></app-header>
+        <div class="body" [ngClass]="{'space': isShowHeader}"><router-outlet></router-outlet></div>
+        <app-footer *ngIf="isShowFooter"></app-footer>
+    </div>
+</section>

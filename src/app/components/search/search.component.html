@@ -1,0 +1,46 @@
+<section class="main_section">
+    <div class="header-bar">
+      <i (click)=" onBack()" class="bi bi-arrow-left" style="cursor: pointer;"></i>
+      <input #searchInput type="search" placeholder="search for products,brand and more" [(ngModel)]="searchTerm"
+        (input)="filterItems()">
+      <i class="bi bi-search"></i>
+    </div>
+    <div *ngIf="(hideWinterCollection || hideSearchedArticles || hideSearchedBrand) && (filteredWinter.length === 0 && filteredArticles.length === 0 && filteredBrands.length === 0)" class="no-items-found">
+      <p>{{ noItemsFoundMessage }}</p>
+    </div>
+  
+    <div class="winter-wear" *ngIf="!hideWinterCollection">
+      <span >WINTER WEARCOLLECTION'S</span>
+      <div class="row mt-2">
+        <div class="col-sm-3 col-3" *ngFor="let images of filteredWinter">
+          <img src="{{images.img}}" alt="">
+          <p>{{images.price}}</p>
+        </div>
+      </div>
+    </div>
+  
+    <div class="searched-articles" *ngIf="!hideSearchedArticles">
+      <span>MOST SEARCHED ARTICLES</span>
+      <div class="row mt-2">
+        <div class="col-sm-3 col-3" *ngFor="let images of filteredArticles ">
+          <div class="image_container">
+            <img src="{{images.img}}" alt="">
+            <div class="img_title">
+              <p>{{images.name}}
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+    <div class="searched-brand" *ngIf="!hideSearchedBrand">
+      <span>MOST SEARCHED BRAND</span>
+      <div class="row mt-2">
+        <div class="col-sm-3 col-4" *ngFor="let images of filteredBrands ">
+          <img src="{{images.img}}" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+  

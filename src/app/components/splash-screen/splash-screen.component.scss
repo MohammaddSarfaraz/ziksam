@@ -1,0 +1,20 @@
+.splash {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    padding-top: 0 !important;
+    position: fixed;
+    inset: 0;
+
+    img {
+        height: 150px;
+    }
+
+    h5 {
+        text-align: center;
+        font-family: serif;
+        // -webkit-box-reflect: below 1px linear-gradient(transparent,#0005);
+    }
+}

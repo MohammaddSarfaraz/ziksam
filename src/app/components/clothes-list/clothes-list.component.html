@@ -1,0 +1,515 @@
+<!-- <section style="width: 100%;display: flex;"> 
+    <div style="width: 20%;min-height: 100vh;background-color: #fff;">
+        <div style="height: 110px;background-color: #fff;">
+            <div style="padding: 20px;">
+                <span
+                    style="font-size: 14px;color: #282c3f;font-weight: 700;color: #282c3f;">
+                    Shirts For Men & Boy
+                </span>
+            </div>
+            <div
+                style="display: flex;align-items: center;padding: 0 20px;">
+                <span style="font-weight: 700;color: #282c3f;">FILTERS</span>
+                <span
+                    style="margin-left: auto;color: #ff3f6c;font-size: 12px;font-weight: 700;cursor: pointer;">
+                    CLEAR ALL</span>
+            </div>
+        </div>
+        <ul class="categories" style="border-top: 1px solid #dddddd;">
+            <h5
+                style="font-size: 13px;font-weight: 700;color: #282c3f;">CATEGORIES</h5>
+            <li> <input type="checkbox"> <label>Tshirts</label></li>
+            <li> <input type="checkbox"> <label>Shirts</label></li>
+            <li> <input type="checkbox"> <label>Sweattshirts</label></li>
+            <li> <input type="checkbox"> <label>Kurtas</label></li>
+            <li> <input type="checkbox"> <label>Jackets</label></li>
+            <li> <input type="checkbox"> <label>Sweaters</label></li>
+        </ul>
+
+        <ul class="categories">
+            <div>
+                <div *ngIf="isShowData"
+                    style="height: 40px;width: 100%;position: relative;display: flex;justify-content: space-between;
+                    align-items: center;">
+                    <h5 style="font-size: 13px;font-weight: 700;">BRAND </h5>
+                    <i class="bi bi-search search"
+                        (click)="searchClicked()"></i>
+                </div>
+                <div *ngIf="iShowSearchBar"
+                    style="height: 40px;width: 100%;position: relative;display: flex;justify-content: space-between;
+                    align-items: center;">
+                    <input type="text" placeholder="Search for Brand"
+                        style="padding: 10px;font-size: 14px; width: 100%;height: 100%;border: none;background-color: #ebebeb;border-radius: 20px;outline: none;">
+                    <i
+                        style="position: absolute;top: 50%;right: 10px;transform: translateY(-50%);"
+                        (click)="closeClicked()" class="bi bi-x search"></i>
+                </div>
+
+            </div>
+            <li> <input type="checkbox"> <label>TSON</label></li>
+            <li> <input type="checkbox"> <label>Roadster</label></li>
+            <li> <input type="checkbox"> <label>WROGN</label></li>
+            <li> <input type="checkbox"> <label>U.S. Polo Assn.</label></li>
+            <li> <input type="checkbox"> <label>HERE&NOW</label></li>
+            <li> <input type="checkbox"> <label>HIGHLANDER</label></li>
+            <li> <input type="checkbox"> <label>Mast & Harbour</label></li>
+            <li> <input type="checkbox"> <label>Indian Terrain</label></li>
+            <li> <input type="checkbox"> <label>Arrow</label></li>
+            <li> <input type="checkbox"> <label>SPARKY</label></li>
+            <li> <input type="checkbox"> <label>PAVILION</label></li>
+        </ul>
+
+        <ul class="categories">
+            <h5
+                style="font-size: 13px;font-weight: 700;color: #282c3f;">PRICE</h5>
+            <li> <input type="checkbox"> <label>Rs. 149 to Rs.
+                    37612</label></li>
+            <li> <input type="checkbox"> <label>Rs. 37612 to Rs.
+                    75075</label></li>
+            <li> <input type="checkbox"> <label>Rs. 75075 to Rs.
+                    112538</label></li>
+        </ul>
+
+        <ul class="categories">
+            <h5
+                style="font-size: 13px;font-weight: 700;color: #282c3f;">COLOR</h5>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #0074d9;margin-left: 10px;"></span>
+                <label>Blue</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #36454f;margin-left: 10px;"></span>
+                <label>Black</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;border: 1px solid #c0c0c0; background-color: #ffffff;margin-left: 10px;"></span>
+                <label>White</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #3c4477;margin-left: 10px;"></span>
+                <label>Navy Blue</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #5eb160;margin-left: 10px;"></span>
+                <label>Green</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #9fa8ab;margin-left: 10px;"></span>
+                <label>Grey</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #d34b56;margin-left: 10px;"></span>
+                <label>Red</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #eadc32;margin-left: 10px;"></span>
+                <label>Yellow</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #b03060;margin-left: 10px;"></span>
+                <label>Maroon</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #f1a9c4;margin-left: 10px;"></span>
+                <label>Pink</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #3d9970;margin-left: 10px;"></span>
+                <label>Olive</label>
+            </li>
+            <li>
+                <input type="checkbox">
+                <span
+                    style="height: 15px;width: 15px;border-radius: 50%;background-color: #dd2f86;margin-left: 10px;"></span>
+                <label>Rose</label>
+            </li>
+        </ul>
+
+        <ul class="categories">
+            <h5
+                style="font-size: 13px;font-weight: 700;color: #282c3f;">DISCOUNTRANGE
+            </h5>
+            <li> <input type="radio"> <label>10% and above</label></li>
+            <li> <input type="radio"> <label>20% and above</label></li>
+            <li> <input type="radio"> <label>30% and above</label></li>
+            <li> <input type="radio"> <label>40% and above</label></li>
+            <li> <input type="radio"> <label>50% and above</label></li>
+            <li> <input type="radio"> <label>60% and above</label></li>
+            <li> <input type="radio"> <label>70% and above</label></li>
+            <li> <input type="radio"> <label>80% and above</label></li>
+            <li> <input type="radio"> <label>90% and above</label></li>
+        </ul>
+    </div>
+
+    <div style="width: 80%;">
+
+        <div class="header">
+            <div>
+                <button>Bundles <i class="bi bi-chevron-down"></i></button>
+                <button>Country of Origin <i
+                        class="bi bi-chevron-down"></i></button>
+                <button>Size <i class="bi bi-chevron-down"></i></button>
+            </div>
+
+            <div class="option">
+                <span>Sort by : <span style="font-weight: 500;">Recommonded</span><i style="margin-left: 40px;"
+                        class="bi bi-chevron-down"></i>
+                    <ul>
+                        <li>Recommonded</li>
+                        <li>What's New</li>
+                        <li>Popularity</li>
+                        <li>Better Discount</li>
+                        <li>Price: High to Low</li>
+                        <li>Price: Low to High</li>
+                        <li>Costomer Rating</li>
+                    </ul>
+                </span>
+            </div>
+
+        </div>
+        <div class="row">
+            <div class="col-sm-3" *ngFor="let ziksam of clothes"
+                style="padding: 30px 30px 0px 30px;">
+                <div class="main-photo">
+                    <ngx-slick-carousel class="carousel"
+                        #bannerslick="slick-carousel" [config]="bannerConfig">
+                        <div ngxSlickItem class="slide"
+                            *ngFor="let ziksam of clothes">
+                            <img class="image" src="{{ziksam.photo}}" alt>
+                        </div>
+                    </ngx-slick-carousel>
+
+                    <div>
+                        <img (click)="goToProductDetailsPage()" class="image"
+                            src="{{ziksam.photo}}" alt>
+                    </div>
+                    <div class="rate">
+                        <pre>{{ziksam.rating}} <i class="bi bi-star-fill"></i><span>{{ziksam.veiw}}</span></pre>
+                    </div>
+                    <div class="main-div">
+                        <div style="padding: 10px 10px 1px">
+                            <h6 style="color: #282c3f;">{{ziksam.brands}}</h6>
+                            <h6
+                                style="color: #535766;font-size: 14px;font-weight: 400;">{{ziksam.quality}}</h6>
+                            <h6
+                                style="font-size: 14px;color: #282c3f;">{{ziksam.offerCost}}
+                                <span
+                                    style="text-decoration: line-through;color: #7e818c;font-weight: 400; margin-left: 5px;
+                                    font-size: 12px;">{{ziksam.cost}}</span>
+                                <span
+                                    style="color: #ff905a;font-weight: 400; font-size: 12px;margin-left: 5px;">
+                                    {{ziksam.percent}}</span>
+                            </h6>
+                        </div>
+                        <div class="visible">
+                            <div style="display: flex;justify-content: center;">
+                                <button>
+                                    <i
+                                        style="font-size: 14px;margin-right: 10px;"
+                                        class="bi bi-heart"></i>WISHLIST
+                                </button>
+                            </div>
+                            <p
+                                style="font-size: 13px; color: #707070;margin-top: 10px;margin-bottom: 2px;">{{ziksam.size}}</p>
+                        </div>
+                    </div>
+
+                      <div class="similar" (click)="openCanvas('offcanvasRight')">
+                        <i style="font-size: 13px;"
+                            class="bi bi-arrow-repeat"></i>
+                        <span class="hidden-text" style="font-size: 11px;">VIEW
+                            SIMILAR</span>
+                     </div>
+                </div>
+
+                <div class="offcanvas offcanvas-end" tabindex="-1"
+                    id="offcanvasRight" aria-labelledby="offcanvasRightLabel">
+                    <div style="display: flex;padding: 24px 15px 0;">
+                        <h5 style="font-size: 16px;">SIMILAR PRODUCTS</h5>
+                        <i style="margin-left: auto;cursor: pointer;"
+                            data-bs-dismiss="offcanvas" aria-label="Close"
+                            class="bi bi-x-lg"></i>
+                    </div>
+                    <div class="offcanvas-body">
+                        <div *ngFor="let cloth of canvas">
+                            <img src="{{cloth.img}}" alt>
+                            <div style="padding: 10px;">
+                                <h6
+                                    style="color: #282c3f;">{{cloth.brand}}</h6>
+                                <h6
+                                    style="color: #535766;font-size: 14px;font-weight: 400;">{{cloth.text}}</h6>
+                                <h6
+                                    style="font-size: 14px;color: #282c3f;">{{cloth.offerCost}}
+                                    <span
+                                        style="text-decoration: line-through;color: #7e818c;font-weight: 400; margin-left: 5px;
+                                    font-size: 12px;">{{cloth.cost}}</span>
+                                    <span
+                                        style="color: #ff905a;font-weight: 400; font-size: 12px;margin-left: 5px;">
+                                        {{cloth.percent}}</span>
+                                </h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section> -->
+
+<section>
+    <div class="heading-title">
+        <div>
+            <span class="home">Home&nbsp;/&nbsp;</span><span
+                class="cloth">Clothimg&nbsp;/&nbsp;</span><span class="men">Men
+                T-Shirts</span>
+            <p>Men T-shirts - <span>100 items</span></p>
+        </div>
+        <div class="filter">
+            <button class="btnn" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasBottom"
+                aria-controls="offcanvasBottom">Filter</button>
+
+            <div class="offcanvas offcanvas-bottom" tabindex="-1"
+                id="offcanvasBottom" aria-labelledby="offcanvasBottomLabel">
+                <!-- <div class="offcanvas-header">
+                    <h5 class="offcanvas-title"
+                        id="offcanvasBottomLabel">Offcanvas bottom</h5>
+                    <button type="button" class="btn-close text-reset"
+                        data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body small">
+                    ...
+                </div> -->
+            </div>
+        </div>
+    </div>
+
+    <div class="full-width">
+        <div class="left_container">
+            <div class="filters">
+                <span>FILTERS</span>
+            </div>
+
+            <div class="categories left-filters">
+                <span class="check-title">CATEGORIES</span>
+                <ul class="custom-checkbox">
+                    <li *ngFor="let list of category"><input
+                            type="checkbox">{{list.name}}
+                        <small>{{list.qntty}}</small></li>
+                </ul>
+            </div>
+
+            <div class="brand left-filters">
+                <div class="header">
+                    <!-- <span class="check-title">BRAND</span> -->
+                    <div *ngIf="isShowData"
+                        style="height: 40px;width: 100%;position: relative;display: flex;justify-content: space-between;
+                    align-items: center;">
+                        <h5 style="font-size: 13px;font-weight: 700;">BRAND
+                        </h5>
+                        <i class="bi bi-search searchh"
+                            (click)="searchClicked()"></i>
+                    </div>
+                    <div *ngIf="iShowSearchBar"
+                        style="height: 40px;width: 100%;position: relative;display: flex;justify-content: space-between;
+                    align-items: center;">
+                        <input type="text" placeholder="Search for Brand"
+                            style="padding: 5px 10px;font-size: 14px; width: 100%;height: 80%;border: none;background-color: #ebebeb;border-radius: 20px;outline: none;">
+                        <i style="position: absolute;top: 50%;right: 5px;transform: translateY(-50%);font-size: 25px;"
+                            (click)="closeClicked()" class="bi bi-x search"></i>
+                    </div>
+                </div>
+                <ul class="custom-checkbox">
+                    <li *ngFor="let list of brand"><input
+                            type="checkbox">{{list.name}}<small>{{list.qntty}}</small></li>
+                    <span class="more">+ 100 more</span>
+                </ul>
+            </div>
+
+            <div class="price left-filters">
+                <span class="check-title">PRICE</span>
+                <ul class="custom-checkbox">
+                    <li *ngFor="let list of price"><input
+                            type="checkbox">{{list.rupees}}<small>{{list.qntty}}</small></li>
+                </ul>
+            </div>
+
+            <div class="color left-filters">
+                <span class="check-title">COLOR</span>
+                <ul class="custom-checkbox product-color">
+                    <li *ngFor="let list of color">
+                        <div class="bg-container"
+                            [ngStyle]="{ 'background-color': list.bg }"></div>
+                        <span>{{ list.color }}</span><small>{{ list.qntty
+                            }}</small>
+                    </li>
+                </ul>
+                <span class="more">+39 more</span>
+            </div>
+
+            <div class="discount left-filters">
+                <span class="check-title">DISCOUNT RANGE</span>
+                <ul class="custom-checkbox">
+                    <li *ngFor="let list of discount"><input
+                            type="radio"><span>{{list.precent}}</span></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right_container">
+
+            <div class="horizontal-filters-base">
+                <ul class="filter-list">
+                    <li (click)="toggleSection('Bundles')">Bundles <i
+                            class="bi bi-chevron-down"></i></li>
+                    <li (click)="toggleSection('Countries')">Country of Origin
+                        <i class="bi bi-chevron-down"></i></li>
+                    <li (click)="toggleSection('Sizes')">Size <i
+                            class="bi bi-chevron-down"></i></li>
+                </ul>
+
+                <!-- <div class="sortby">
+          <div class="sort-container">
+            <p>sort by : <span>Recommended <i class="bi bi-chevron-down"></i></span></p>
+          </div>
+        </div> -->
+                <div class="option">
+                    <span>Sort by : <span
+                            style="font-weight: 500;">Recommonded</span><i
+                            style="margin-left: 40px;"
+                            class="bi bi-chevron-down"></i>
+                        <ul>
+                            <li>Recommonded</li>
+                            <li>What's New</li>
+                            <li>Popularity</li>
+                            <li>Better Discount</li>
+                            <li>Price: High to Low</li>
+                            <li>Price: Low to High</li>
+                            <li>Costomer Rating</li>
+                        </ul>
+                    </span>
+                </div>
+            </div>
+            <div class="hidecontainer">
+                <ul *ngIf="activeSection === 'Bundles'">
+                    <li *ngFor="let list of Bundles"><input
+                            type="checkbox">&nbsp; {{list.name}}</li>
+                </ul>
+                <ul *ngIf="activeSection === 'Countries'">
+                    <li *ngFor="let list of Countries"><input
+                            type="checkbox">&nbsp; {{list.name}}</li>
+                </ul>
+                <ul *ngIf="activeSection === 'Sizes'"
+                    style="flex-wrap: wrap;line-height: 10px;">
+                    <li style="white-space: nowrap;"
+                        *ngFor="let list of Sizes"><input type="checkbox">&nbsp;
+                        {{list.size}}</li>
+                </ul>
+            </div>
+            <div class="product_container">
+                <ul class="result-base">
+                    <li class="product-base"
+                        *ngFor="let product of productBase">
+                        <div class="hover">
+                            <ngx-slick-carousel class="carousel"
+                                #slickModal="slick-carousel"
+                                [config]="carouselSettings">
+                                <div ngxSlickItem class="slide product-slider"
+                                    *ngFor="let img of product.images">
+                                    <img (click)="goToProductDetailsPage()"
+                                        [src]="img" alt="Product Image">
+                                    <div class="rating">
+                                        <span>{{product.rate}} &nbsp;<i
+                                                class="bi bi-star-fill"></i> |
+                                            <span>{{product.view}}</span></span>
+                                    </div>
+                                    <div (click)="viewSimilarProduct()"
+                                        class="view-similar">
+                                        <img
+                                            src="assets/images/icons/rotate.png"
+                                            alt>
+                                        <span class="view">view similar</span>
+                                    </div>
+                                </div>
+                            </ngx-slick-carousel>
+                            <div class="product-info">
+                                <h3 class="product-brand">{{product.brand}}</h3>
+                                <p
+                                    class="product-product">{{product.product}}</p>
+                                <p class="product-price">{{product.price}}<span
+                                        class="product-strike">{{product.strike}}</span><span
+                                        class="product-discount">{{product.discount}}</span></p>
+                            </div>
+                            <div class="overlay">
+                                <div>
+                                    <button class="wishlist-btn"><i
+                                            class="bi bi-heart"></i>&nbsp;&nbsp;
+                                        {{product.wishbtn}}</button>
+                                    <p class="product-size">{{product.size}}</p>
+                                    <p
+                                        class="product-price">{{product.price}}<span
+                                            class="product-strike">{{product.strike}}</span><span
+                                            class="product-discount">{{product.discount}}</span></p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- similar products -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasScrolling"
+    aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header">
+        <h6 class="offcanvas-title" id="offcanvasScrollingLabel"
+            style="margin: auto;">SIMILAR PRODUCTS</h6>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+            aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="results-similarGrid">
+            <li (click)="goToProductDetailsPage()" class="product-base"
+                *ngFor="let product of similarProduct">
+                <div>
+                    <img src="{{product.img}}" alt>
+                </div>
+                <div class="product-thumbShim">
+                    <h3>{{product.brand}}</h3>
+                    <h4>{{product.name}}</h4>
+                    <div class="product-productInfo">
+                        <span class="product-price">{{product.strike}}</span>
+                        <span class="product-strike">{{product.price}}</span>
+                        <span
+                            class="product-discount">{{product.discount}}</span>
+                    </div>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>
+<!-- similar products -->

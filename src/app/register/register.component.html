@@ -1,0 +1,42 @@
+<section style="display: flex;justify-content: center;align-items: center;min-height: 91vh;
+    background-image: url(../assets/login-image/back-image.avif);background-size: cover;">
+    <div class="main">
+        <div class="header">
+            <!-- <img style="width: 100%;" src="../assets/login-image/logo.png" alt=""> -->
+            <!-- <h5>Welcome</h5> -->
+            <h5>ZIKSAM</h5>
+            <!-- <p>Please enter your details to register.</p> -->
+        </div>
+        <div>
+            <form action="">
+                <div class="register">
+                    <label for="">User name</label>
+                    <input type="text" placeholder="Enter your name" required>
+                    <label for="">Email</label>
+                    <input type="text" placeholder="Enter your email..." required>
+                    <!-- <label for="">Password</label>
+                    <div style="position: relative;">
+                        <input [type]="passwordVisible ? 'text' : 'password'" placeholder="Enter your password"
+                            required>
+                        <i (click)="togglePasswordVisibility()"
+                            [ngClass]="{'bi-eye': passwordVisible, 'bi-eye-slash': !passwordVisible}" class="bi"
+                            style="position: absolute; right: 8px;top: 42%; transform: translateY(-50%);"></i>
+                    </div> -->
+                    <label for="">Number</label>
+                    <input type="number" placeholder="Enter your phone nu...">
+                </div>
+                <div class="checkbox">
+                    <input type="checkbox" required>
+                    <label for="">Remember me</label>
+                    <a href="">Forgot password?</a>
+                </div>
+                <div class="bttn">
+                    <button (click)="goToHomePage()">Register</button>
+                </div>
+                <!-- <div class="foot">
+                    <p>Don't have an account yet? <span (click)="goToLoginPage()">Login</span></p>
+                </div> -->
+            </form>
+        </div>
+    </div>
+</section>

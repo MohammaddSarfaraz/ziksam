@@ -1,0 +1,40 @@
+<section style="display: flex;justify-content: center;align-items: center;min-height: 91.4vh;
+background-image: url(../assets/login-image/back-image.avif);background-size: cover;">
+    <div class="main">
+        <div class="header">
+            <!-- <img style="width: 100%;" src="../assets/login-image/logo.png" alt=""> -->
+            <!-- <h5>Welcome</h5> -->
+            <h5>ZIKSAM</h5>
+            <!-- <p>Please enter your details to login.</p> -->
+        </div>
+        <div>
+            <form action="">
+                <div class="login-email">
+                    <label for="">Email</label>
+                    <input type="text" placeholder="Enter your email..." required>
+                    <label for="">Password</label>
+                    <div style="position: relative;">
+                        <input [type]="passwordVisible ? 'text' : 'password'" placeholder="Enter your password"
+                            required>
+                        <i (click)="togglePasswordVisibility()"
+                            [ngClass]="{'bi-eye': passwordVisible, 'bi-eye-slash': !passwordVisible}" class="bi"
+                            style="position: absolute; right: 8px;top: 42%; transform: translateY(-50%);"></i>
+                    </div>
+                </div>
+                <div class="checkbox">
+                    <input type="checkbox" required>
+                    <label for="">Remember me</label>
+                    <!-- <a href="">Forgot password?</a> -->
+                    <span>Forgot password?</span>
+
+                </div>
+                <div class="bttn">
+                    <button (click)="goToHomePage()">Login</button>
+                </div>
+                <div class="foot">
+                    <p>Don't have an account yet ?</p>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
